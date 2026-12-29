@@ -1,0 +1,25 @@
+# Scherzer's (1936) Blur of Round Electron Lenses Has a Hard 3D Floor Set by Field Strength and Bore Size
+
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v1` (2026-12-29)  
+**Permanent record:** https://mathpreprints.org/JNSJJ.VMVGC  
+**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25762807  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.25762806
+
+## Abstract
+
+Scherzer (1936) proved that static round electron lenses without space charge blur: their coefficients $`C_s`$ and $`C_c`$ of spherical and chromatic aberration are positive. How small can they be when the field is limited? We prove five laws for static fields without charges or currents in an infinite cylinder of radius $R$, at whose wall the magnetic field is at most $`B_{\mathrm{sat}}`$ or the electric field at most $`E_{\mathrm{br}}`$. (1) For round magnetic lenses we give explicit relativistic lower bounds for $`C_s`$, for $`C_c`$ and for both together, also for specimens inside the field. The separate bounds grow with $R$ if the field vanishes at the specimen. Electrostatic lenses have a similar bound for $`C_c`$. (2) A straight column of magnetic multipoles that forms a stigmatic image has chromatic aberration in every direction, with an explicit lower bound for its $`2\times2`$ matrix. (3) Crossed electric and magnetic quadrupoles can remove it. At constant axial potential, with distance $L$ from object to image, this needs $`E_{\mathrm{br}}L^2/R\ge\pi^2(mc^2/e)\gamma^3\beta^2`$, and explicit fields do it with a peak wall field below $2.84$ times this bound when $L/R$ is large. (4) An octupole of length $`L_c`$ changes the isotropic spherical wave aberration of a beam that fits into it by at most $`\frac{3}{64}B_{\mathrm{sat}}RL_c/(h/2e)`$ wavelengths. (5) With real pupil functions and any defocus, the root-mean-square probe radius is at least $`c\,C_s^{1/4}\lambda^{3/4}`$ at wavelength $`\lambda`$, with the best constant $`c=0.3422692200\ldots`$ (computer-assisted proof, exact integer arithmetic). For uncorrected round magnetic lenses it is also at least $`\sqrt{\pi\hbar\sigma_\delta/(eB_{\mathrm{sat}})}`$, where $`\sigma_\delta`$ is the relative spread of the relativistic beam potential. At fixed $`\sigma_\delta`$ this bound is independent of the voltage, and no energy-independent static phase plate lowers it.
+
+## Contents
+
+- `paper/charged_particle_optics_five_laws_v1.pdf`: the paper (v1, 41 pages).
+- `paper/charged_particle_optics_five_laws_v1.tex`: its LaTeX source.
+- `paper/fig1_law1_clear_bore_pareto.pdf, paper/fig2_law2_law3_multipole_achromat.pdf, paper/fig3_law4_correctors_crossover.pdf, paper/fig4_law5_wave_resolution_benchmarks.pdf`: the figures.
+- `SHA256SUMS`: checksums of the files.
+
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+
+<!-- TIMESTAMP_PROOFS_START -->
+<!-- TIMESTAMP_PROOFS_END -->
