@@ -1,0 +1,71 @@
+paper	declaration	status	scope	comparator
+Lemma 2.1(ii)	ChargedParticleOptics.lemma0_solenoid_bipolar_bounds	PROVED	Pointwise solenoid convolution bounds on K_R * b0 and K'_R * b0 (bipolar wall field) for any UnitMultipoleKernel (K'_R * b0 = (K_R * b0)' not stated)	yes
+Lemma 2.1(ii)	ChargedParticleOptics.lemma0_solenoid_unipolar_gradient_bound	PROVED	Unipolar solenoid convolution bound on K'_R * b0 for nonnegative bounded wall field (sharpness and K'_R * b0 = (K_R * b0)' not stated)	yes
+Lemma 2.1(ii)	ChargedParticleOptics.lemma0_multipole_bounds	PROVED	Complex multipole (m >= 1) pointwise convolution bounds on R^{-(m-1)} (K_R * bm) and R^{-(m-1)} (K'_R * bm) for any UnitMultipoleKernel	yes
+Lemma 2.1(iii)	ChargedParticleOptics.lemma0_harnack_bound	PROVED GIVEN kernel log-derivative bound	Single-polarity Harnack convolution ratio bound abs((K'_R * b0)/(K_R * b0)) <= j1/R for nonnegative bounded wall field continuous and positive at a point	yes
+Lemma 2.1(iv)	ChargedParticleOptics.lemma0_parseval_and_bore_energy	PROVED GIVEN Watson Bessel bounds and Plancherel wall/bore inequalities	Parseval wall-coercivity and cylindrical bore-energy coercivity across m = 0 and 2 <= m <= M derived from Bessel integrands	yes
+Theorem 3.1(iii)	ChargedParticleOptics.law1_universal_floors_finite_image	PROVED	Universal C_c and C_s floors, one-parameter Pareto family, upper bounds on b*, three-term Pareto envelope, and product floor for finite real imaging (immersed-inclusive)	yes
+Theorem 3.1(iii)	ChargedParticleOptics.law1_universal_floors_collimation	PROVED GIVEN CcRound/CsRound limits and boundary decay	Universal C_c, C_s, one-parameter Pareto, three-term Pareto, and product floors in the collimation limit abs(M) = infinity	yes
+Theorem 3.1(iv)	ChargedParticleOptics.law1_clear_bore_excess	PROVED GIVEN |kappa(z_o)| <= eta kmax (0 <= eta < 1), |kappa'| <= cg kmax/R, and comparison ray (zbar, hbar)	Finite-image bipolar ramp domination, zbar <= z_i, strict excesses Phi_c > pi/4 and Phi_s > 5pi/128, and C_c, C_s floors given |kappa(z_o)| <= eta kmax (0 <= eta < 1)	yes
+Theorem 3.1(iv)	ChargedParticleOptics.law1_large_bore_scaling	PROVED	Change-of-variables large-bore sqrt(Lambda / c_g) integral scaling identity at eta = 0 for any continuous y' given c_g s1^2 <= Lambda	yes
+Theorem 3.1(v)	ChargedParticleOptics.law1_harnack_tretner_collimation	PROVED GIVEN |kappa'| <= (j01/R)|kappa| and collimation limits	Crossover-independent Harnack-Tretner geometric floor C_c >= R / (2 j01) for a collimated outgoing beam	yes
+Theorem 3.1(v)	ChargedParticleOptics.law1_immersed_unipolar_monotone	PROVED GIVEN 0 < kappa <= kmax, |kappa'| <= (j01/R) kappa, and collimation limits	Strict excess Phi_imm > pi/4 and closed-form monotone immersed unipolar collimation floors	yes
+Theorem 3.2(ii)	ChargedParticleOptics.law1E_picht_floor_finite_image	PROVED	Relativistic electrostatic Picht chromatic floor with pi/4 factor at both ends for finite real imaging	yes
+Theorem 4.1(i)	ChargedParticleOptics.law2_dirichlet_matrix_identity	PROVED GIVEN momentum-sensitivity ODE hodeXd	Symmetric positive-definite identity -(1/2) X'(z_i)^T Xdot(z_i) = (1/2) integral (X')^T X'	yes
+Theorem 4.1(iii)	ChargedParticleOptics.law2_universal_loewner_floor	PROVED	Universal 3D bore-saturation Loewner matrix floor C_c >= (pi / (8 sqrt(Lambda_max))) (I_2 + M^{-1} M^{-T}) for straight stigmatic magnetic multipole columns	yes
+Theorem 4.1(ii)	ChargedParticleOptics.law2_unshielded_working_distance	PROVED	Unshielded working-distance Loewner floor on disjoint object and image drifts for 0 < Lambda_wd, given sqrt(Lambda_wd) d_o <= pi/2, sqrt(Lambda_wd) d_i <= pi/2, and residual field bound <= Lambda_wd on both drifts	yes
+Theorem 5.1(i)	ChargedParticleOptics.law3_chromatic_identity	PROVED GIVEN energy-sensitivity ODE hodeXd	Crossed-field identity -(p0 v0 / 2) X'(z_i)^T Xd(z_i) = CcExBMatrix	yes
+Theorem 5.1(ii)	ChargedParticleOptics.law3_round_beam_nogo	PROVED	Pointwise 2 x 2 trace inequality -abs(q) quadrupoleStrength (lam1 - lam2) <= tr(X^T (q D_E) X)	yes
+Theorem 5.1(ii)	ChargedParticleOptics.law3_kelman_yavor_achromat	PROVED GIVEN positive Dirichlet eigenpair (lam1, u)	Diagonal Kel'man-Yavor achromat matrix X with X(0) = X(L) = 0, X'(0) = I_2, det(X) > 0 on (0, L), and CcExBMatrix = 0 given u'(0) > 0, u'(L) < 0 (no magnetic quadrupole appears; that X solves the ray equation is not stated)	yes
+Theorem 5.1(iii)	ChargedParticleOptics.law3_breakdown_length_floor	PROVED	Relativistic breakdown-length floor E_br L^2 / R_c >= pi^2 (m c^2 / e) gamma_0 (gamma_0^2 - 1) = pi^2 gamma_0^2 p_0 v_0 / abs(q) given g_E <= E_br / R_c and v^T C_c v <= 0 for some v != 0 (no paraxial ODE assumed)	yes
+Theorem 5.1(iv)	ChargedParticleOptics.law3_stored_energy_floor	PROVED GIVEN 2D vector-norm H0^1->L^4 Sobolev hypothesis (unconstrained K0) and physical-space bore-energy bound	Finite-energy electric stored-energy lower bound for achromatic crossed-field columns	yes
+Theorem 6.1(i)(a)	ChargedParticleOptics.law4_octupole_flux_quantum_ceiling	PROVED	Octupole flux-quantum wave-aberration ceiling abs(Delta W_4) / lambda_dB <= (3/64) B_sat R_c L_c / (h / (2 e)) given norm(o) <= B_sat / R_c^3 and beam clearance ||alpha_max (u_p e^{i phi} + u_m e^{-i phi})|| <= R_c for all phi	yes
+Theorem 6.1(i)(b)	ChargedParticleOptics.law4_octupole_chromatic_penalty	PROVED GIVEN matrix Frobenius-norm H0^1->L^4 Sobolev hypothesis (unconstrained K0)	Global chromatic-octupole Sobolev and L^infty penalty bounding abs(Delta C_s^{oct}) by (tr C_c)^2 with normal modes u_p, u_m defined from X	yes
+Theorem 6.1(ii)	ChargedParticleOptics.law4_hexapole_ceiling	PROVED	Double-hexapole rigidity-squared and bore-independent ceilings for continuous k_3 on [0, L_h] given beam clearance h0 alpha_max <= R_c	yes
+Theorem 6.1(ii)	ChargedParticleOptics.law4_relativistic_crossover	PROVED	Exact equality and strict-inequality crossover equivalences comparing octupole and double-hexapole ceilings	yes
+Theorem 7.1(ii)	ChargedParticleOptics.law5_spherical_floor_and_cSch_enclosure	PROVED GIVEN Bazley-Fox interval for Lambda_probe and variational/spectral inequalities	17-digit enclosure for c_Sch and spherical probe-radius floor sigma_r >= c_Sch C_s^{1/4} lambda_dB^{3/4}	yes
+Theorem 7.1(iii)	ChargedParticleOptics.law5_chromatic_floor	PROVED GIVEN diamagnetic lower bound and 2D Heisenberg inequality	Wave-optical chromatic probe-radius floor sigma_r >= sqrt(abs(C_c) lambda_dB sigma_delta / pi) valid for complex static phase plates	yes
+Theorem 7.1(iv)	ChargedParticleOptics.law5_magnetic_length_floors	PROVED GIVEN Law 1 and Law 5 floors	Momentum-cancelling magnetic-length chromatic floor (unconditional on spherical aberration) and conditional spherical magnetic-length floor	yes
+Lemma 2.1(ii)	ChargedParticleOptics.lemma0_unit_kernel_deriv_l1	PROVED	Exact L^1 gradient norm of a unit Polya-frequency multipole kernel equals 2 K(0)	no
+Lemma 2.1(i)-(ii)	ChargedParticleOptics.lemma0_rescaled_kernel_norms	PROVED	Rescaling identities for L^1 norms of K_R and K'_R	no
+Lemma 2.1(iii)	ChargedParticleOptics.lemma0_harnack_kernel_from_factorization	PROVED GIVEN Laplace factorization and derivative-convolution bound	Pulls factor j1 out of assumed integral bound on |K'|	no
+Lemma 2.1(iv)	ChargedParticleOptics.lemma0_bessel_m0_multiplier	PROVED	Modified Bessel lower bound I_0(x)^2 + I_1(x)^2 >= 1 + (3/4) x^2	no
+Lemma 2.1(iv)	ChargedParticleOptics.lemma0_bore_energy_m0_disk	PROVED	Exact radial disk integral for solenoid bore energy	no
+Lemma 2.1(iv)	ChargedParticleOptics.lemma0_bessel_Fm_lower_bound	PROVED	Modified Bessel multipole multiplier lower bound F_m(x) >= 1 + ((m+1)/(2 m^2)) x^2	no
+Lemma 2.1(iv)	ChargedParticleOptics.lemma0_bore_energy_mult_disk	PROVED	Exact radial disk integral for multipole bore energy	no
+Theorem 3.1(i)	ChargedParticleOptics.law1_Cc_eq_integral_h'_sq	PROVED	Exact Dirichlet identity C_c = integral (h')^2 for finite real imaging	no
+Theorem 3.1(i)	ChargedParticleOptics.law1_Cs_family_identity	PROVED	Zero-boundary-term one-parameter Scherzer family identity for C_s in finite real imaging	no
+Theorem 3.1(i)	ChargedParticleOptics.law1_pareto_general	PROVED	Coupled (C_s, C_c) Pareto lower bound for finite real imaging given h'(z_star) = 0	no
+Theorem 3.1(ii)	ChargedParticleOptics.law1_sturm_picone_comparison	PROVED	Sturm-Picone slope and L^p envelope comparison principle	no
+Theorem 3.1(iii)	ChargedParticleOptics.law1_Cc_floor_finite_image_c0	PROVED	Universal C_c floor for C^0 wavenumber profiles in finite real imaging	no
+Theorem 3.1(v)	ChargedParticleOptics.law1_harnack_tretner_finite_image	PROVED GIVEN |kappa'| <= (j01/R)|kappa|	Finite-imaging Harnack-Tretner bound abs(1 - (h'(z_i))^2) <= (2 j01 / R) C_c	no
+Theorem 3.2(i)	ChargedParticleOptics.law1E_integrand_schur_h'	PROVED	Pointwise Schur complement lower bound in h' for CcElecIntegrand	no
+Theorem 3.2(i)	ChargedParticleOptics.law1E_Cc_pos	PROVED	Strict positivity C_c^{elec} > 0 for relativistic electrostatic round lenses	no
+Theorem 3.2(ii)	ChargedParticleOptics.law1E_picht_ode	PROVED	Exact relativistic Picht transformation u = (U*)^{1/4} h to u'' + T_rel u = 0	no
+Theorem 3.2(ii)	ChargedParticleOptics.law1E_integrand_schur_picht	PROVED	Pointwise Schur complement lower bound in the Picht variable u	no
+Theorem 3.2(ii)	ChargedParticleOptics.law1E_relativistic_monotonicity	PROVED	Monotonicity of relativistic Picht prefactors in U	no
+Theorem 3.2(ii)	ChargedParticleOptics.law1E_field_free_picht_ramp	PROVED	Field-free electrostatic Picht ramp bound	no
+Theorem 3.2(ii)	ChargedParticleOptics.law1E_nonrelativistic_prefactor	PROVED	Exact value 5 pi / (6 sqrt(3)) of the electrostatic floor prefactor at eps = 0 (no limit stated)	no
+Theorem 4.1(i)	ChargedParticleOptics.law2_symplectic_magnification	PROVED	Symplectic Wronskian conservation M^{-1} = X'(z_i)^T	no
+Theorem 4.1(ii)	ChargedParticleOptics.law2_shielded_working_distance	PROVED	Shielded working-distance Loewner floor given constant slope on both drifts (not derived from zero field)	no
+Theorem 4.1(iii)	ChargedParticleOptics.law2_larmor_radial_inequality	PROVED	Larmor-frame radial differential inequality u'' >= -Lambda_max u	no
+Theorem 4.1(iii)	ChargedParticleOptics.law2_strict_2d_stigmatic_obstruction	PROVED	Scalar inequalities 2 kmax/R < lambdaMax kmax R and sinh(sqrt(2 kmax/R)(z_i - z_o)) > 0	no
+Theorem 4.1(iii)	ChargedParticleOptics.law2_round_lens_recovery	PROVED	Exact recovery of Theorem 3.1 round-lens C_c from the 2 x 2 matrix law	no
+Theorem 5.1(iii)	ChargedParticleOptics.law3_poincare_1d_dirichlet	PROVED	1D Dirichlet Poincare inequality on [a, b] with constant ((b - a) / pi)^2 (sharpness not stated)	no
+Theorem 5.1(v)	ChargedParticleOptics.law3_varying_potential_floor	PROVED GIVEN varying-potential achromaticity inequality	Varying-potential breakdown-length lower bound	no
+Theorem 6.1(i)	ChargedParticleOptics.law4_octupole_azimuthal_average	PROVED	Azimuthal average identity 6 u_+^2 u_-^2 for octupole perturbation	no
+Theorem 6.1(i)	ChargedParticleOptics.law4_octupole_anisotropy_identity	PROVED	Pointwise identity ||u_p u_m||^2 = (lam1 - lam2)^2 / 16 given ||u_p||^2 + ||u_m||^2 = (lam1 + lam2)/2 and (||u_p||^2 - ||u_m||^2)^2 = lam1 lam2 (no azimuthal average)	no
+Theorem 6.1(ii)	ChargedParticleOptics.law4_hexapole_kernel_folding_and_real	PROVED	Double-hexapole kernel folding and real-valuedness of hexQuadForm	no
+Theorem 6.1(ii)	ChargedParticleOptics.law4_hexapole_equality_iff	PROVED	Exact equality characterization for continuous double-hexapole profiles	no
+Theorem 7.1(i)	ChargedParticleOptics.law5_orthogonal_gradient_and_phase_plate_immunity	PROVED	Pointwise real/complex norm-squared chromatic phase expansions	no
+Theorem 7.1(ii)	ChargedParticleOptics.law5_region_mu_nonneg	PROVED	Algebraic inequality r^6 <= (r^3 + mu r)^2 for r >= 0 and mu >= 0	no
+Theorem 7.1(ii)	ChargedParticleOptics.law5_region_mu_le_neg7	PROVED	IMS localization arithmetic lower bound for mu <= -7	no
+Theorem 7.1(ii)	ChargedParticleOptics.law5_quadratic_convexity_certification	PROVED	Quadratic convexity certification step on compact mu-intervals	no
+Theorem 7.1(ii)	ChargedParticleOptics.law5_bazley_fox_positivity	PROVED	Finite-matrix Bazley-Fox intermediate-operator positivity lemma	no
+Theorem 7.1(iii)	ChargedParticleOptics.law5_chromatic_gaussian_attainment	PROVED	Exact Gaussian pupil attainment identity for probeVarFunctional	no
+Witness	ChargedParticleOptics.witness_uniform_solenoid_ray	PROVED	Concrete non-vacuous witness: uniform solenoid ray on [0, pi]	no
+Witness	ChargedParticleOptics.witness_uniform_solenoid_Cc	PROVED	Concrete non-vacuous witness: uniform solenoid chromatic integral C_c = pi/2	no
+Witness	ChargedParticleOptics.witness_quadrupole	PROVED	Concrete non-vacuous witness: symmetric traceless quadMat 3 4 with strength 5	no
+Witness	ChargedParticleOptics.witness_rotMat_orth	PROVED	Concrete non-vacuous witness: orthogonality of rotMat theta	no
+Witness	ChargedParticleOptics.witness_loewner_nontrivial	PROVED	Concrete non-vacuous witness: strict LoewnerGE order between 2 x 2 matrices	no
+Witness	ChargedParticleOptics.witness_hexQuadForm_const	PROVED	Concrete non-vacuous witness: constant double-hexapole kernel integral equals 1/3	no

@@ -1,0 +1,60 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+import ChargedParticleOptics
+
+#check @ChargedParticleOptics.lemma0_solenoid_bipolar_bounds
+#check @ChargedParticleOptics.lemma0_solenoid_unipolar_gradient_bound
+#check @ChargedParticleOptics.lemma0_multipole_bounds
+#check @ChargedParticleOptics.lemma0_harnack_bound
+#check @ChargedParticleOptics.lemma0_parseval_and_bore_energy
+#check @ChargedParticleOptics.law1_universal_floors_finite_image
+#check @ChargedParticleOptics.law1_universal_floors_collimation
+#check @ChargedParticleOptics.law1_clear_bore_excess
+#check @ChargedParticleOptics.law1_large_bore_scaling
+#check @ChargedParticleOptics.law1_harnack_tretner_collimation
+#check @ChargedParticleOptics.law1_immersed_unipolar_monotone
+#check @ChargedParticleOptics.law1E_picht_floor_finite_image
+#check @ChargedParticleOptics.law2_dirichlet_matrix_identity
+#check @ChargedParticleOptics.law2_universal_loewner_floor
+#check @ChargedParticleOptics.law2_unshielded_working_distance
+#check @ChargedParticleOptics.law3_chromatic_identity
+#check @ChargedParticleOptics.law3_round_beam_nogo
+#check @ChargedParticleOptics.law3_kelman_yavor_achromat
+#check @ChargedParticleOptics.law3_breakdown_length_floor
+#check @ChargedParticleOptics.law3_stored_energy_floor
+#check @ChargedParticleOptics.law4_octupole_flux_quantum_ceiling
+#check @ChargedParticleOptics.law4_octupole_chromatic_penalty
+#check @ChargedParticleOptics.law4_hexapole_ceiling
+#check @ChargedParticleOptics.law4_relativistic_crossover
+#check @ChargedParticleOptics.law5_spherical_floor_and_cSch_enclosure
+#check @ChargedParticleOptics.law5_chromatic_floor
+#check @ChargedParticleOptics.law5_magnetic_length_floors
+
+#print axioms ChargedParticleOptics.lemma0_solenoid_bipolar_bounds
+#print axioms ChargedParticleOptics.lemma0_solenoid_unipolar_gradient_bound
+#print axioms ChargedParticleOptics.lemma0_multipole_bounds
+#print axioms ChargedParticleOptics.lemma0_harnack_bound
+#print axioms ChargedParticleOptics.lemma0_parseval_and_bore_energy
+#print axioms ChargedParticleOptics.law1_universal_floors_finite_image
+#print axioms ChargedParticleOptics.law1_universal_floors_collimation
+#print axioms ChargedParticleOptics.law1_clear_bore_excess
+#print axioms ChargedParticleOptics.law1_large_bore_scaling
+#print axioms ChargedParticleOptics.law1_harnack_tretner_collimation
+#print axioms ChargedParticleOptics.law1_immersed_unipolar_monotone
+#print axioms ChargedParticleOptics.law1E_picht_floor_finite_image
+#print axioms ChargedParticleOptics.law2_dirichlet_matrix_identity
+#print axioms ChargedParticleOptics.law2_universal_loewner_floor
+#print axioms ChargedParticleOptics.law2_unshielded_working_distance
+#print axioms ChargedParticleOptics.law3_chromatic_identity
+#print axioms ChargedParticleOptics.law3_round_beam_nogo
+#print axioms ChargedParticleOptics.law3_kelman_yavor_achromat
+#print axioms ChargedParticleOptics.law3_breakdown_length_floor
+#print axioms ChargedParticleOptics.law3_stored_energy_floor
+#print axioms ChargedParticleOptics.law4_octupole_flux_quantum_ceiling
+#print axioms ChargedParticleOptics.law4_octupole_chromatic_penalty
+#print axioms ChargedParticleOptics.law4_hexapole_ceiling
+#print axioms ChargedParticleOptics.law4_relativistic_crossover
+#print axioms ChargedParticleOptics.law5_spherical_floor_and_cSch_enclosure
+#print axioms ChargedParticleOptics.law5_chromatic_floor
+#print axioms ChargedParticleOptics.law5_magnetic_length_floors

@@ -1,0 +1,39 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "ChargedParticleOptics.lemma0_solenoid_bipolar_bounds",
+    "ChargedParticleOptics.lemma0_solenoid_unipolar_gradient_bound",
+    "ChargedParticleOptics.lemma0_multipole_bounds",
+    "ChargedParticleOptics.lemma0_harnack_bound",
+    "ChargedParticleOptics.lemma0_parseval_and_bore_energy",
+    "ChargedParticleOptics.law1_universal_floors_finite_image",
+    "ChargedParticleOptics.law1_universal_floors_collimation",
+    "ChargedParticleOptics.law1_clear_bore_excess",
+    "ChargedParticleOptics.law1_large_bore_scaling",
+    "ChargedParticleOptics.law1_harnack_tretner_collimation",
+    "ChargedParticleOptics.law1_immersed_unipolar_monotone",
+    "ChargedParticleOptics.law1E_picht_floor_finite_image",
+    "ChargedParticleOptics.law2_dirichlet_matrix_identity",
+    "ChargedParticleOptics.law2_universal_loewner_floor",
+    "ChargedParticleOptics.law2_unshielded_working_distance",
+    "ChargedParticleOptics.law3_chromatic_identity",
+    "ChargedParticleOptics.law3_round_beam_nogo",
+    "ChargedParticleOptics.law3_kelman_yavor_achromat",
+    "ChargedParticleOptics.law3_breakdown_length_floor",
+    "ChargedParticleOptics.law3_stored_energy_floor",
+    "ChargedParticleOptics.law4_octupole_flux_quantum_ceiling",
+    "ChargedParticleOptics.law4_octupole_chromatic_penalty",
+    "ChargedParticleOptics.law4_hexapole_ceiling",
+    "ChargedParticleOptics.law4_relativistic_crossover",
+    "ChargedParticleOptics.law5_spherical_floor_and_cSch_enclosure",
+    "ChargedParticleOptics.law5_chromatic_floor",
+    "ChargedParticleOptics.law5_magnetic_length_floors"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
